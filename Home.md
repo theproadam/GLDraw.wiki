@@ -4,8 +4,8 @@ GLDraw is still in development, here is a roadmap for things that will need to a
 
 
 ### Roadmap
-- Add proper `Invoke()` garbage collector.
-- Clean up C++ side.
-- Load each OpenGL function the **proper** way.
+- ~~Add proper `Invoke()` garbage collector.~~ Replaced with thread safe invoke
+- ~~Clean up C++ side.~~ C++ side removed
+- ~~Load each OpenGL function the **proper** way.~~ Done
 - Add enums.
-- Add internal function support
+- ~~Add internal function support~~ Done
